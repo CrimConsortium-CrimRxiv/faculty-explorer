@@ -2041,7 +2041,7 @@ window.__DATA__ = {
           "email": "jcaplan@scj.rutgers.edu",
           "research_interests": "Communities, Crime (Analysis & Prevention), Policing, Environmental Criminology, GIS Mapping, Risk Terrain Modeling",
           "profile_url": "https://rscj.newark.rutgers.edu/people/faculty/caplan-joel/",
-          "crimrxiv_member": false
+          "crimrxiv_member": true
         },
         {
           "name": "Ko-lin Chin",
@@ -13715,7 +13715,7 @@ window.__DATA__ = {
   ],
   "sources_note": "Departments in this directory come from two sources: the U.S. News & World Report criminology rankings and the Academy of Doctoral Programs in Criminology & Criminal Justice (ADPCCJ) member roster. Rankings are intentionally not shown or used for sorting. Additional CrimConsortium member directories (US plus international) were collected from each institution's public faculty page.",
   "compiled_at": "2026-11-04T00:00:00+00:00",
-  "build_version": 23,
-  "build_date": "2026-11-04",
-  "refresh_note": "Build 23 (2026-11-04): roster corrections from reader feedback. Tarleton State and Louisville now draw from their department faculty pages instead of a stale school page and a search directory; verified omissions added at Temple, UT Dallas, UCF, Georgia State, Ole Miss and USF. Previous full re-verification: 2026-10-31 (build 22)."
+  "build_version": 24,
+  "build_date": "2026-12-08",
+  "refresh_note": "Build 24 (2026-12-08): Joel Caplan (Rutgers University--Newark) now tagged as CrimConsortium through the Rutgers Center on Public Security, a new member. Other Rutgers School of Criminal Justice faculty are not tagged. Build 23 (2026-11-04): roster corrections from reader feedback. Tarleton State and Louisville now draw from their department faculty pages instead of a stale school page and a search directory; verified omissions added at Temple, UT Dallas, UCF, Georgia State, Ole Miss and USF. Previous full re-verification: 2026-10-31 (build 22)."
 };
